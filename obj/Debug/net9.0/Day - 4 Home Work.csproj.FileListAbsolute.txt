@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\Day - 4 Home Work\bin\Debug\net9.0\Day - 4 Home Work.exe
+C:\Users\ASUS\Desktop\Day - 4 Home Work\bin\Debug\net9.0\Day - 4 Home Work.deps.json
+C:\Users\ASUS\Desktop\Day - 4 Home Work\bin\Debug\net9.0\Day - 4 Home Work.runtimeconfig.json
+C:\Users\ASUS\Desktop\Day - 4 Home Work\bin\Debug\net9.0\Day - 4 Home Work.dll
+C:\Users\ASUS\Desktop\Day - 4 Home Work\bin\Debug\net9.0\Day - 4 Home Work.pdb
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.dll
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\refint\Day - 4 Home Work.dll
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.pdb
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\Day - 4 Home Work.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\Day - 4 Home Work\obj\Debug\net9.0\ref\Day - 4 Home Work.dll
